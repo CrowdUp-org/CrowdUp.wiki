@@ -1,65 +1,66 @@
 # Development Conventions
 
-Queste sono le convenzioni standard che tutti i developer di CrowdUp devono seguire per mantenere un codebase coerente e organizzato.
+These are the standard conventions that all CrowdUp developers must follow to maintain a coherent and organized codebase.
 
 ## Git Workflow
 
 ### Branch Naming Convention
 
-I nomi dei branch devono seguire il formato: `type/scope/description`
+Branch names must follow the format: `type/scope/description`
 
-#### Tipi di Branch
+#### Branch Types
 
-- **feature/** - Nuove funzionalità
-  ```
-  feature/auth-google-oauth
-  feature/post-creation-form
-  feature/company-verification
-  ```
+- **feature/** - New features
+ ```
+ feature/auth-google-oauth
+ feature/post-creation-form
+ feature/company-verification
+ ```
 
-- **bugfix/** - Correzione di bug
-  ```
-  bugfix/trending-hardcoded-data
-  bugfix/localStorage-vulnerability
-  bugfix/image-upload-validation
-  ```
+- **bugfix/** - Bug fixes
+ ```
+ bugfix/trending-hardcoded-data
+ bugfix/localStorage-vulnerability
+ bugfix/image-upload-validation
+ ```
 
-- **hotfix/** - Fix urgenti in produzione
-  ```
-  hotfix/critical-security-patch
-  hotfix/database-connection-issue
-  ```
+- **hotfix/** - Urgent production fixes
+ ```
+ hotfix/critical-security-patch
+ hotfix/database-connection-issue
+ ```
 
-- **docs/** - Documentazione e wiki
-  ```
-  docs/setup-instructions
-  docs/api-endpoints
-  docs/deployment-guide
-  ```
+- **docs/** - Documentation and wiki
+ ```
+ docs/setup-instructions
+ docs/api-endpoints
+ docs/deployment-guide
+ ```
 
-- **refactor/** - Miglioramenti al codice senza nuove funzionalità
-  ```
-  refactor/auth-context
-  refactor/api-routes-organization
-  refactor/component-structure
-  ```
+- **refactor/** - Code improvements without new features
+ ```
+ refactor/auth-context
+ refactor/api-routes-organization
+ refactor/component-structure
+ ```
 
-- **chore/** - Manutenzione, dipendenze, configurazione
-  ```
-  chore/update-dependencies
-  chore/eslint-configuration
-  chore/github-actions-setup
-  ```
+- **chore/** - Maintenance, dependencies, configuration
+ ```
+ chore/update-dependencies
+ chore/eslint-configuration
+ chore/github-actions-setup
+ ```
 
-#### Regole
-- Usare lowercase
-- Separare le parole con hyphen (-)
-- Essere descrittivi ma concisi (max 50 caratteri)
-- Non usare numeri direttamente, usare il numero dell'issue
+#### Rules
+
+- Use lowercase
+- Separate words with hyphens (-)
+- Be descriptive but concise (max 50 characters)
+- Don't use numbers directly, use issue numbers
 
 ### Commit Message Format
 
-Seguire il formato Conventional Commits:
+Follow the Conventional Commits format:
 
 ```
 <type>(<scope>): <subject>
@@ -69,49 +70,49 @@ Seguire il formato Conventional Commits:
 <footer>
 ```
 
-#### Tipi di Commit
+#### Commit Types
 
-- **feat** - Nuova funzionalità
-  ```
-  feat(auth): add Google OAuth integration
-  ```
+- **feat** - New feature
+ ```
+ feat(auth): add Google OAuth integration
+ ```
 
-- **fix** - Correzione di bug
-  ```
-  fix(trending): replace hardcoded data with database queries
-  ```
+- **fix** - Bug fix
+ ```
+ fix(trending): replace hardcoded data with database queries
+ ```
 
-- **docs** - Aggiornamenti documentazione
-  ```
-  docs(setup): add environment variables section
-  ```
+- **docs** - Documentation updates
+ ```
+ docs(setup): add environment variables section
+ ```
 
-- **style** - Formattazione, semicoloni, etc. (no logic changes)
-  ```
-  style(components): format PostCard spacing
-  ```
+- **style** - Formatting, semicolons, etc. (no logic changes)
+ ```
+ style(components): format PostCard spacing
+ ```
 
-- **refactor** - Refactoring del codice
-  ```
-  refactor(auth-context): simplify token validation
-  ```
+- **refactor** - Code refactoring
+ ```
+ refactor(auth-context): simplify token validation
+ ```
 
-- **perf** - Miglioramenti di performance
-  ```
-  perf(database): add indexes to posts table
-  ```
+- **perf** - Performance improvements
+ ```
+ perf(database): add indexes to posts table
+ ```
 
-- **test** - Aggiunta o modifica di test
-  ```
-  test(auth): add login flow tests
-  ```
+- **test** - Adding or modifying tests
+ ```
+ test(auth): add login flow tests
+ ```
 
-- **chore** - Manutenzione
-  ```
-  chore(deps): upgrade Next.js to 15.4.10
-  ```
+- **chore** - Maintenance
+ ```
+ chore(deps): upgrade Next.js to 15.4.10
+ ```
 
-#### Esempi Completi
+#### Complete Examples
 
 ```
 feat(auth): implement localStorage security fix (#36)
@@ -140,7 +141,7 @@ Closes #14
 [type] Brief description (#issue-number)
 ```
 
-Esempi:
+Examples:
 - `[Feature] Add Google OAuth integration (#5)`
 - `[Bugfix] Fix localStorage XSS vulnerability (#36)`
 - `[Docs] Add API documentation (#21)`
@@ -149,21 +150,26 @@ Esempi:
 
 ```markdown
 ## Description
-Breve descrizione dei cambiamenti
+
+Brief description of changes
 
 ## Type of Change
+
 - [ ] New feature
 - [ ] Bug fix
 - [ ] Breaking change
 - [ ] Documentation update
 
 ## Related Issues
+
 Closes #123
 
 ## How to Test
-Spiegare come testare i cambiamenti
+
+Explain how to test the changes
 
 ## Checklist
+
 - [ ] Code follows style guidelines
 - [ ] Tests added/updated
 - [ ] Documentation updated
@@ -173,13 +179,14 @@ Spiegare come testare i cambiamenti
 ## Code Style Conventions
 
 ### TypeScript
-- Usare `const` per default, `let` se necessario, non usare `var`
-- Scrivere type annotations per function parameters e return values
-- Usare interfaces per definire object shapes
-- Abilitare strict mode in `tsconfig.json`
+
+- Use `const` by default, `let` if necessary, never use `var`
+- Write type annotations for function parameters and return values
+- Use interfaces to define object shapes
+- Enable strict mode in `tsconfig.json`
 
 ```typescript
-// ✅ Corretto
+// ✅ Correct
 interface User {
   id: string;
   name: string;
@@ -190,7 +197,7 @@ const getUserById = (id: string): Promise<User> => {
   // implementation
 };
 
-// ❌ Sbagliato
+// ❌ Wrong
 const user = { id: '123' };
 function getUser(id) {
   // no types
@@ -198,13 +205,14 @@ function getUser(id) {
 ```
 
 ### React Components
-- Usare functional components con hooks
-- Naming: `PascalCase` per components, `camelCase` per utilities
+
+- Use functional components with hooks
+- Naming: `PascalCase` for components, `camelCase` for utilities
 - Destructure props
-- Memoizzare components quando necessario
+- Memoize components when necessary
 
 ```typescript
-// ✅ Corretto
+// ✅ Correct
 interface PostCardProps {
   id: string;
   title: string;
@@ -220,7 +228,7 @@ export default memo(PostCard);
 
 ### Naming Conventions
 
-- **File names**: `kebab-case` per components, `camelCase` per utilities
+- **File names**: `kebab-case` for components, `camelCase` for utilities
 - **Folders**: `kebab-case`
 - **Functions**: `camelCase`
 - **Constants**: `UPPER_SNAKE_CASE`
@@ -245,13 +253,13 @@ src/
 
 ## Testing Conventions
 
-- Creare test file nello stesso livello del component/function
-- Naming: `fileName.test.ts` oppure `__tests__/fileName.ts`
+- Create test files at the same level as the component/function
+- Naming: `fileName.test.ts` or `__tests__/fileName.ts`
 - Coverage target: 70%+
-- Testare behavior, non implementazione
+- Test behavior, not implementation
 
 ```typescript
-// ✅ Corretto
+// ✅ Correct
 describe('PostCard', () => {
   it('should call onVote when clicked', () => {
     const onVote = jest.fn();
@@ -264,10 +272,10 @@ describe('PostCard', () => {
 
 ## Documentation Conventions
 
-- Documentare funzioni pubbliche con JSDoc
-- Aggiungere commenti per logica complessa
-- Mantenere README e wiki aggiornati
-- Aggiungere examples di utilizzo
+- Document public functions with JSDoc
+- Add comments for complex logic
+- Keep README and wiki up to date
+- Add usage examples
 
 ```typescript
 /**
@@ -286,33 +294,37 @@ const getTrendingPosts = async (
 
 ## Review Checklist
 
-Prima di aprire una PR, assicurarsi che:
+Before opening a PR, ensure that:
 
-- [ ] Branch creato da `main` e aggiornato
-- [ ] Commit messages seguono le convenzioni
-- [ ] Nessun console.log o debug code
-- [ ] Type errors risolti
-- [ ] Linting passa (`npm run lint`)
-- [ ] Tests passano (`npm run test`)
-- [ ] Build passa (`npm run build`)
-- [ ] Documentazione aggiornata se necessario
-- [ ] Non ci sono conflitti con `main`
+- [ ] Branch created from `main` and up to date
+- [ ] Commit messages follow conventions
+- [ ] No console.log or debug code
+- [ ] Type errors resolved
+- [ ] Linting passes (`npm run lint`)
+- [ ] Tests pass (`npm run test`)
+- [ ] Build passes (`npm run build`)
+- [ ] Documentation updated if necessary
+- [ ] No conflicts with `main`
 
 ## Tools Configuration
 
 ### ESLint
+
 - Configuration in `.eslintrc.mjs`
 - Run: `npm run lint`
 
 ### TypeScript
+
 - Configuration in `tsconfig.json`
-- Strict mode abilitato
+- Strict mode enabled
 
 ### Prettier
+
 - Configuration in `.prettierrc`
 - Format: `npm run format`
 
 ### Git Hooks (Husky)
+
 - Pre-commit: Lint staging files
 - Pre-push: Run tests
 
