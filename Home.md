@@ -7,7 +7,8 @@ Benvenuti nella documentazione ufficiale di **CrowdUp**, una piattaforma di feed
 1. **[[Setup & Installation]]** - Guida per configurare l'ambiente di sviluppo
 2. **[[Features & Roadmap]]** - Panoramica delle funzionalità e roadmap del progetto
 3. **[[API & Architecture]]** - Documentazione tecnica, API endpoints e architettura
-4. **[[Deployment & DevOps]]** - Guide per deployment, CI/CD, monitoring e troubleshooting
+4. **[[Deployment & DevOps]]** - Guide per deployment, CI/CD, monitor
+5. **[[Development Conventions]]** - Convenzioni di sviluppo, branch naming, commit messages, code styleing e troubleshooting
 
 ---
 
