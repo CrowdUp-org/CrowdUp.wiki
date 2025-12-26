@@ -1,25 +1,26 @@
-# CrowdUp - Documentazione Progetto
+# CrowdUp - Project Documentation
 
-Benvenuti nella documentazione ufficiale di **CrowdUp**, una piattaforma di feedback sociale dove gli utenti possono sottomettere bug report, feature request e reclami su aziende e prodotti.
+Welcome to the official documentation of **CrowdUp**, a social feedback platform where users can submit bug reports, feature requests, and complaints about companies and products.
 
-## Indice Principale
+## Main Index
 
-1. **[[Setup & Installation]]** - Guida per configurare l'ambiente di sviluppo
-2. **[[Features & Roadmap]]** - Panoramica delle funzionalità e roadmap del progetto
-3. **[[API & Architecture]]** - Documentazione tecnica, API endpoints e architettura
-4. **[[Deployment & DevOps]]** - Guide per deployment, CI/CD, monitor
-5. **[[Development Conventions]]** - Convenzioni di sviluppo, branch naming, commit messages, code styleing e troubleshooting
+1. **[[Setup & Installation]]** - Guide to configure the development environment
+2. **[[Features & Roadmap]]** - Overview of project features and roadmap
+3. **[[API & Architecture]]** - Technical documentation, API endpoints and architecture
+4. **[[Deployment & DevOps]]** - Guides for deployment, CI/CD, monitoring
+5. **[[Development Conventions]]** - Development conventions, branch naming, commit messages, code styling and troubleshooting
 
 ---
 
 ## About CrowdUp
 
-CrowdUp è un ecosistema trasparente dove:
-- **Utenti** possono segnalare problemi e le aziende possono rispondere pubblicamente
-- **Aziende** ottengono feedback in tempo reale dai clienti
-- **Comunità** crea un sistema reputazionale per incentivare feedback di qualità
+CrowdUp is a transparent ecosystem where:
 
-### Stack Tecnologico
+- **Users** can report issues and companies can respond publicly
+- **Companies** get real-time feedback from customers
+- **Community** creates a reputation system to encourage quality feedback
+
+### Technology Stack
 
 - **Frontend:** Next.js 15, React 19, TypeScript, Tailwind CSS
 - **Backend:** Node.js 20, Supabase PostgreSQL
