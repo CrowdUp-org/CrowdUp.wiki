@@ -485,9 +485,9 @@ The feed is your window into the CrowdUp community.
 
 ## Need Help?
 
-- **Getting started?** See [Getting-Started](Getting-Started.md)
-- **Troubleshooting issues?** See [Troubleshooting](Troubleshooting.md)
-- **Back to home:** [Home](Home.md)
+- **Getting started?** See [Getting-Started](Getting-Started)
+- **Troubleshooting issues?** See [Troubleshooting](Troubleshooting)
+- **Back to home:** [Home](Home)
 
 ---
 

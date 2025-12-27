@@ -32,35 +32,35 @@ CrowdUp emphasizes community-driven content and engagement, with algorithms that
 ## Quick Links
 
 ### 🚀 Getting Started
-- **New to CrowdUp?** Start here → [Getting Started](Getting-Started.md)
+- **New to CrowdUp?** Start here → [Getting Started](Getting-Started)
   - 5-minute setup
   - Create your first account
   - Post your first idea
 
 ### 📚 How to Use
-- **Explore features** → [Features](Features.md)
+- **Explore features** → [Features](Features)
   - Posting and engagement
   - Messaging and follows
   - Profiles and settings
   - Apps and companies
 
 ### ❓ Need Help?
-- **Troubleshooting issues** → [Troubleshooting](Troubleshooting.md)
+- **Troubleshooting issues** → [Troubleshooting](Troubleshooting)
   - Login & signup problems
   - App loading issues
   - Feature-specific help
 
 ### 🛠️ Want to Contribute?
-- **Developer setup & contribution** → [Contributing](Contributing.md)
+- **Developer setup & contribution** → [Contributing](Contributing)
   - How to set up development environment
   - Project structure overview
   - How to submit code changes
   - Development best practices
 
-- **Development conventions & standards** → [Development Conventions](Development-Conventions.md)
+-- **Development conventions & standards** → [Development Conventions](Development-Conventions)
 
 ### 📋 For Administrators
-- **Deployment & operations** → [Deployment](Deployment.md) *(restricted access)*
+- **Deployment & operations** → [Deployment](Deployment) *(restricted access)*
   - Deploying to production
   - Environment configuration
   - Database management
@@ -71,19 +71,19 @@ CrowdUp emphasizes community-driven content and engagement, with algorithms that
 ## For End-Users
 
 ### I'm new to CrowdUp
-1. **Start here:** [Getting Started](Getting-Started.md) — 5-minute quick start guide
-2. **Then explore:** [Features](Features.md) — learn about all available features
-3. **Having issues?** Check [Troubleshooting](Troubleshooting.md) for common solutions
+1. **Start here:** [Getting Started](Getting-Started) — 5-minute quick start guide
+2. **Then explore:** [Features](Features) — learn about all available features
+3. **Having issues?** Check [Troubleshooting](Troubleshooting) for common solutions
 
 ### I want to learn more about a feature
-- **Creating posts:** See "Creating Posts" in [Features](Features.md)
-- **Voting and engagement:** See "Voting & Comments" in [Features](Features.md)
-- **Messaging other users:** See "Messaging" in [Features](Features.md)
-- **Using profiles:** See "User Profiles" in [Features](Features.md)
-- **Settings & privacy:** See "Settings & Privacy" in [Features](Features.md)
+-- **Creating posts:** See "Creating Posts" in [Features](Features)
+-- **Voting and engagement:** See "Voting & Comments" in [Features](Features)
+-- **Messaging other users:** See "Messaging" in [Features](Features)
+-- **Using profiles:** See "User Profiles" in [Features](Features)
+-- **Settings & privacy:** See "Settings & Privacy" in [Features](Features)
 
 ### I'm having a problem
-- Check [Troubleshooting](Troubleshooting.md) — covers common issues and solutions
+-- Check [Troubleshooting](Troubleshooting) — covers common issues and solutions
 - If your issue isn't listed, consider reaching out to the community or opening an issue on GitHub
 
 ---
@@ -91,17 +91,17 @@ CrowdUp emphasizes community-driven content and engagement, with algorithms that
 ## For Developers & Contributors
 
 ### I want to contribute code
-1. **Set up your environment:** [Contributing](Contributing.md) — step-by-step development setup
-2. **Understand the project:** [Contributing](Contributing.md) → Project Structure section
-3. **Make changes and submit:** [Contributing](Contributing.md) → Making Changes & Submitting PRs
-4. **Technical deep dive:** See full developer documentation in the repository (referenced in [Contributing](Contributing.md))
+1. **Set up your environment:** [Contributing](Contributing) — step-by-step development setup
+2. **Understand the project:** [Contributing](Contributing) → Project Structure section
+3. **Make changes and submit:** [Contributing](Contributing) → Making Changes & Submitting PRs
+4. **Technical deep dive:** See full developer documentation in the repository (referenced in [Contributing](Contributing))
 
-For coding standards, conventions, and the review checklist see: [Development Conventions](Development-Conventions.md)
+For coding standards, conventions, and the review checklist see: [Development Conventions](Development-Conventions)
 
 ### I want to understand the architecture
-- **Architecture overview:** See [Contributing](Contributing.md) → Project Structure
-- **Full technical docs:** Check `docs/` folder in the main repository
-- **API reference:** See `API.md` in the repository
+-- **Architecture overview:** See [Contributing](Contributing) → Project Structure
+-- **Full technical docs:** Check `docs/` folder in the main repository
+-- **API reference:** See `API` in the repository
 
 ### I want to report a bug or suggest a feature
 - Open an issue on the [GitHub repository](https://github.com/CrowdUp-org/crowdup)
@@ -112,7 +112,7 @@ For coding standards, conventions, and the review checklist see: [Development Co
 ## For Administrators
 
 ### Deploying CrowdUp to production
-- **See:** [Deployment](Deployment.md) *(administrator access only)*
+- **See:** [Deployment](Deployment) *(administrator access only)*
   - Step-by-step deployment guide
   - Environment variable configuration
   - Database migrations
@@ -127,13 +127,13 @@ For coding standards, conventions, and the review checklist see: [Development Co
 
 - **GitHub Repository:** [CrowdUp-org/crowdup](https://github.com/CrowdUp-org/crowdup)
 - **Issue Tracker:** [GitHub Issues](https://github.com/CrowdUp-org/crowdup/issues)
-- **License:** See [LICENSE.md](../LICENSE.md)
+- **License:** See [LICENSE](../LICENSE)
 
 ---
 
 ## Community Standards
 
-All CrowdUp community members are expected to follow our Code of Conduct. See [Contributing](Contributing.md) → Code of Conduct for details.
+All CrowdUp community members are expected to follow our Code of Conduct. See [Contributing](Contributing) → Code of Conduct for details.
 
 ---
 

@@ -190,7 +190,7 @@ Having issues with CrowdUp? Find solutions to common problems below.
 - Make sure title and content are clear
 - Check you used right category
 - Share post on social media to boost visibility
-- Review [Features.md](Features.md) for posting best practices
+- Review [Features](Features) for posting best practices
 
 **I can't see other people's posts**
 
@@ -378,8 +378,8 @@ CrowdUp requires a stable internet connection:
 ### Where to get help
 
 1. **Check this guide** — You might find your issue above
-2. **Review [Features.md](Features.md)** — Learn how features work
-3. **Visit [Getting-Started.md](Getting-Started.md)** — Setup help
+2. **Review [Features](Features)** — Learn how features work
+3. **Visit [Getting-Started](Getting-Started)** — Setup help
 4. **GitHub Issues** — Report bugs or suggest features
    - [CrowdUp GitHub](https://github.com/CrowdUp-org/crowdup/issues)
 5. **Community channels** — Ask fellow users
@@ -403,9 +403,9 @@ When reporting a bug, include:
 
 ## Additional Resources
 
-- **Getting Started:** [Getting-Started](Getting-Started.md)
-- **Features Guide:** [Features](Features.md)
-- **Home:** [Home](Home.md)
+- **Getting Started:** [Getting-Started](Getting-Started)
+- **Features Guide:** [Features](Features)
+- **Home:** [Home](Home)
 
 ---
 

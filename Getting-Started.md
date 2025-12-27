@@ -173,7 +173,7 @@ On CrowdUp, you can post:
 
 ### Discover Features
 
-For a complete overview of all features, see [Features](Features.md):
+For a complete overview of all features, see [Features](Features):
 - **Messaging** — Send direct messages to other users
 - **User profiles** — Explore other users' contributions
 - **Apps and companies** — Discover integrated apps and company pages
@@ -188,28 +188,28 @@ For a complete overview of all features, see [Features](Features.md):
 **Can't create an account?**
 - Make sure email is valid and not already used
 - Password must be 8+ characters
-- See [Troubleshooting](Troubleshooting.md) for more help
+- See [Troubleshooting](Troubleshooting) for more help
 
 **Can't log in?**
 - Check that email and password are correct
 - Try resetting your password
-- See [Troubleshooting](Troubleshooting.md)
+- See [Troubleshooting](Troubleshooting)
 
 **Posts not showing up?**
 - Check that you published successfully (you should see it on feed)
-- See [Troubleshooting](Troubleshooting.md)
+- See [Troubleshooting](Troubleshooting)
 
 **Other issues?**
-- Check our [Troubleshooting](Troubleshooting.md) page for solutions
+- Check our [Troubleshooting](Troubleshooting) page for solutions
 - Reach out to the community on GitHub
 
 ---
 
 ## Ready to Go Deeper?
 
-- **Learn all features:** [Features](Features.md)
-- **Solve problems:** [Troubleshooting](Troubleshooting.md)
-- **Back to home:** [Home](Home.md)
+- **Learn all features:** [Features](Features)
+- **Solve problems:** [Troubleshooting](Troubleshooting)
+- **Back to home:** [Home](Home)
 
 ---
 

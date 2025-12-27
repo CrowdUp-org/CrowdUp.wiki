@@ -575,7 +575,7 @@ Keep types synchronized with database:
 
 - **GitHub Discussions** — Ask the community
 - **GitHub Issues** — Search for similar questions
-- **Documentation** — Check [Home](Home.md) and linked docs
+- **Documentation** — Check [Home](Home) and linked docs
 
 ### Stuck on a Problem?
 
@@ -596,8 +596,8 @@ Keep types synchronized with database:
 
 ## Additional Resources
 
-- **Home:** [Home](Home.md)
-- **Features:** [Features](Features.md)
+- **Home:** [Home](Home)
+- **Features:** [Features](Features)
 - **GitHub:** [CrowdUp Repository](https://github.com/CrowdUp-org/crowdup)
 - **Issue Tracker:** [CrowdUp Issues](https://github.com/CrowdUp-org/crowdup/issues)
 
