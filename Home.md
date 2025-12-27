@@ -107,6 +107,8 @@ For coding standards, conventions, and the review checklist see: [Development Co
 - Open an issue on the [GitHub repository](https://github.com/CrowdUp-org/crowdup)
 - Or discuss in community channels
 
+- **Issue labeling guide:** See [Labels Guidelines](Labels_Guideline) for how to categorize issues and apply labels consistently.
+
 ---
 
 ## For Administrators

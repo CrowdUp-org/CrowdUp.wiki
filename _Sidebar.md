@@ -12,6 +12,7 @@
 
 - [Contributing](Contributing)
 - [Development Conventions](Development-Conventions)
+- [Labels Guidelines](Labels_Guideline)
 
 ### Support and troubleshooting
 
