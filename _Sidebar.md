@@ -2,21 +2,17 @@
   <img src="https://img.shields.io/badge/CrowdUp-Wiki-blue" alt="CrowdUp Wiki" />
 </p>
 
+### Start Here
+
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Features](Features)
 
-<details>
-<summary>Guide e sviluppo</summary>
+### Guides and development
 
-- [Contributing](Contributing)  
+- [Contributing](Contributing)
 - [Development Conventions](Development-Conventions)
 
-</details>
-
-<details>
-<summary>Supporto e troubleshooting</summary>
+### Support and troubleshooting
 
 - [Troubleshooting](Troubleshooting)
-
-</details>
