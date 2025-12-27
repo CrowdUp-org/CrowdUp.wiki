@@ -2,8 +2,6 @@
   <img src="https://img.shields.io/badge/CrowdUp-Wiki-blue" alt="CrowdUp Wiki" />
 </p>
 
-## CrowdUp
-
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Features](Features)
