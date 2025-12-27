@@ -146,8 +146,11 @@ Examples:
 - `[Bugfix] Fix localStorage XSS vulnerability (#36)`
 - `[Docs] Add API documentation (#21)`
 
-### PR Description Template
+### PR Description
 
+Just use Copilot summary. Remember to link related issues (see template)
+
+If needed use this template:
 ```markdown
 ## Description
 
@@ -177,54 +180,6 @@ Explain how to test the changes
 ```
 
 ## Code Style Conventions
-
-### TypeScript
-
-- Use `const` by default, `let` if necessary, never use `var`
-- Write type annotations for function parameters and return values
-- Use interfaces to define object shapes
-- Enable strict mode in `tsconfig.json`
-
-```typescript
-// ✅ Correct
-interface User {
-  id: string;
-  name: string;
-  email: string;
-}
-
-const getUserById = (id: string): Promise<User> => {
-  // implementation
-};
-
-// ❌ Wrong
-const user = { id: '123' };
-function getUser(id) {
-  // no types
-}
-```
-
-### React Components
-
-- Use functional components with hooks
-- Naming: `PascalCase` for components, `camelCase` for utilities
-- Destructure props
-- Memoize components when necessary
-
-```typescript
-// ✅ Correct
-interface PostCardProps {
-  id: string;
-  title: string;
-  onVote: (id: string) => void;
-}
-
-const PostCard: React.FC<PostCardProps> = ({ id, title, onVote }) => {
-  return <div onClick={() => onVote(id)}>{title}</div>;
-};
-
-export default memo(PostCard);
-```
 
 ### Naming Conventions
 
@@ -305,29 +260,3 @@ Before opening a PR, ensure that:
 - [ ] Build passes (`npm run build`)
 - [ ] Documentation updated if necessary
 - [ ] No conflicts with `main`
-
-## Tools Configuration
-
-### ESLint
-
-- Configuration in `.eslintrc.mjs`
-- Run: `npm run lint`
-
-### TypeScript
-
-- Configuration in `tsconfig.json`
-- Strict mode enabled
-
-### Prettier
-
-- Configuration in `.prettierrc`
-- Format: `npm run format`
-
-### Git Hooks (Husky)
-
-- Pre-commit: Lint staging files
-- Pre-push: Run tests
-
-## Questions?
-
-For questions or clarifications about these conventions, open an issue or discuss in the team chat.

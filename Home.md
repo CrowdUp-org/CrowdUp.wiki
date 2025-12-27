@@ -1,40 +1,140 @@
-# CrowdUp - Project Documentation
+# CrowdUp Wiki - Home
 
-Welcome to the official documentation of **CrowdUp**, a social feedback platform where users can submit bug reports, feature requests, and complaints about companies and products.
+Welcome to **CrowdUp**, the platform for connecting people, ideas, and opportunities. This wiki contains everything you need to get started, use features, troubleshoot issues, contribute to development, and deploy the platform.
 
-## Main Index
+---
 
-1. **[[Setup & Installation]]** - Guide to configure the development environment
-2. **[[Features & Roadmap]]** - Overview of project features and roadmap
-3. **[[API & Architecture]]** - Technical documentation, API endpoints and architecture
-4. **[[Deployment & DevOps]]** - Guides for deployment, CI/CD, monitoring
-5. **[[Development Conventions]]** - Development conventions, branch naming, commit messages, code styling and troubleshooting
+## Table of Contents
+
+1. [About CrowdUp](#about-crowdup)
+2. [Quick Links](#quick-links)
+3. [For End-Users](#for-end-users)
+4. [For Developers & Contributors](#for-developers--contributors)
+5. [For Administrators](#for-administrators)
 
 ---
 
 ## About CrowdUp
 
-CrowdUp is a transparent ecosystem where:
+**CrowdUp** is a social platform designed to foster collaboration and engagement. Users can:
 
-- **Users** can report issues and companies can respond publicly
-- **Companies** get real-time feedback from customers
-- **Community** creates a reputation system to encourage quality feedback
+- **Create and share posts** across various categories
+- **Vote and comment** on posts to signal importance and drive engagement
+- **Connect with others** through user profiles and messaging
+- **Discover trends** with an intelligent feed ranking system
+- **Build credibility** through reputation and community recognition
+- **Explore apps and companies** integrated within the ecosystem
 
-### Technology Stack
-
-- **Frontend:** Next.js 15, React 19, TypeScript, Tailwind CSS
-- **Backend:** Node.js 20, Supabase PostgreSQL
-- **Auth:** better-auth, Google OAuth 2.0
-- **Deployment:** Vercel, Supabase
+CrowdUp emphasizes community-driven content and engagement, with algorithms that surface quality contributions and foster meaningful conversations.
 
 ---
 
 ## Quick Links
 
-- [GitHub Repository](https://github.com/CrowdUp-org/CrowdUp)
-- [Issues & Roadmap](https://github.com/CrowdUp-org/CrowdUp/issues)
-- [Development Milestones](https://github.com/CrowdUp-org/CrowdUp/milestones)
+### 🚀 Getting Started
+- **New to CrowdUp?** Start here → [Getting Started](Getting-Started.md)
+  - 5-minute setup
+  - Create your first account
+  - Post your first idea
+
+### 📚 How to Use
+- **Explore features** → [Features](Features.md)
+  - Posting and engagement
+  - Messaging and follows
+  - Profiles and settings
+  - Apps and companies
+
+### ❓ Need Help?
+- **Troubleshooting issues** → [Troubleshooting](Troubleshooting.md)
+  - Login & signup problems
+  - App loading issues
+  - Feature-specific help
+
+### 🛠️ Want to Contribute?
+- **Developer setup & contribution** → [Contributing](Contributing.md)
+  - How to set up development environment
+  - Project structure overview
+  - How to submit code changes
+  - Development best practices
+
+- **Development conventions & standards** → [Development Conventions](Development-Conventions.md)
+
+### 📋 For Administrators
+- **Deployment & operations** → [Deployment](Deployment.md) *(restricted access)*
+  - Deploying to production
+  - Environment configuration
+  - Database management
+  - Security and monitoring
 
 ---
 
-**Last Updated:** December 26, 2025
+## For End-Users
+
+### I'm new to CrowdUp
+1. **Start here:** [Getting Started](Getting-Started.md) — 5-minute quick start guide
+2. **Then explore:** [Features](Features.md) — learn about all available features
+3. **Having issues?** Check [Troubleshooting](Troubleshooting.md) for common solutions
+
+### I want to learn more about a feature
+- **Creating posts:** See "Creating Posts" in [Features](Features.md)
+- **Voting and engagement:** See "Voting & Comments" in [Features](Features.md)
+- **Messaging other users:** See "Messaging" in [Features](Features.md)
+- **Using profiles:** See "User Profiles" in [Features](Features.md)
+- **Settings & privacy:** See "Settings & Privacy" in [Features](Features.md)
+
+### I'm having a problem
+- Check [Troubleshooting](Troubleshooting.md) — covers common issues and solutions
+- If your issue isn't listed, consider reaching out to the community or opening an issue on GitHub
+
+---
+
+## For Developers & Contributors
+
+### I want to contribute code
+1. **Set up your environment:** [Contributing](Contributing.md) — step-by-step development setup
+2. **Understand the project:** [Contributing](Contributing.md) → Project Structure section
+3. **Make changes and submit:** [Contributing](Contributing.md) → Making Changes & Submitting PRs
+4. **Technical deep dive:** See full developer documentation in the repository (referenced in [Contributing](Contributing.md))
+
+For coding standards, conventions, and the review checklist see: [Development Conventions](Development-Conventions.md)
+
+### I want to understand the architecture
+- **Architecture overview:** See [Contributing](Contributing.md) → Project Structure
+- **Full technical docs:** Check `docs/` folder in the main repository
+- **API reference:** See `API.md` in the repository
+
+### I want to report a bug or suggest a feature
+- Open an issue on the [GitHub repository](https://github.com/CrowdUp-org/crowdup)
+- Or discuss in community channels
+
+---
+
+## For Administrators
+
+### Deploying CrowdUp to production
+- **See:** [Deployment](Deployment.md) *(administrator access only)*
+  - Step-by-step deployment guide
+  - Environment variable configuration
+  - Database migrations
+  - Security checklist
+  - Monitoring and maintenance
+
+⚠️ **Note:** Deployment documentation contains sensitive configuration details and is restricted to authorized administrators.
+
+---
+
+## Additional Resources
+
+- **GitHub Repository:** [CrowdUp-org/crowdup](https://github.com/CrowdUp-org/crowdup)
+- **Issue Tracker:** [GitHub Issues](https://github.com/CrowdUp-org/crowdup/issues)
+- **License:** See [LICENSE.md](../LICENSE.md)
+
+---
+
+## Community Standards
+
+All CrowdUp community members are expected to follow our Code of Conduct. See [Contributing](Contributing.md) → Code of Conduct for details.
+
+---
+
+**Last updated:** December 2025
