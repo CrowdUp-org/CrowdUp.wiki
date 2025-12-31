@@ -17,6 +17,13 @@ Branch names must follow the format: `type/scope/description`
  feature/company-verification
  ```
 
+- **enhancement/** - New Enhancement
+ ```
+ enhancement/admin-panel
+ enhancement/filter-button
+ enhancement/company-verification
+ ```
+
 - **bugfix/** - Bug fixes
  ```
  bugfix/trending-hardcoded-data
